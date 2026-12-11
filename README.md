@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi, I'm Hiba! 👋
 
-<!--
-**hiba2040/hiba2040** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Engineering student at An-Najah National University, enrolled in the Honors Program.
 
-Here are some ideas to get you started:
+### About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎓 Expected graduation: 2027
+- 💻 Interested in Front-End Development and AI.
+- 🌱 Currently learning and improving my programming skills.
+- ✨ Looking for internship opportunities to gain practical experience.
+
+### Languages & Tools I've Used
+
+HTML · CSS · JavaScript · Python · C++ · Java · PHP · SQL · GitHub
+
+### Academic Projects
+
+- [VASE – E-Commerce Website](https://github.com/hiba2040/vase-ecommerce-website)
+- [Customer Churn Prediction](https://github.com/hiba2040/iranian-churn-ml-project)
+- [Smart Plant Watering](https://github.com/hiba2040/smart-plant-watering-ai)
+- [Wasel Palestine](https://github.com/hiba2040/wasel-palestine)
+- [Sweet Store Management System](https://github.com/hiba2040/sweet-store-management-system)
+- [Cooking Management System](https://github.com/SoftwareProjectCookingMgt/cookingMgt)
